@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-I'm a researcher and storyteller working at the intersection of 
-data visualization, HCI, and design.
+I'm a researcher and storyteller working to bridge data and lived experience through visualization.
 
 [Personal Website](https://kekewu.me)
 
