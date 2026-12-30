@@ -1,4 +1,4 @@
-
+![Research Constellation](./constellation.svg)
 
 <p align="center">
   <a href="https://kekewu.me">Personal Website</a>
